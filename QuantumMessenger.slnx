@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="QuantumMessenger.Client/QuantumMessenger.Client.csproj" />
+  <Project Path="QuantumMessenger.Cryptography/QuantumMessenger.Cryptography.csproj" />
+  <Project Path="QuantumMessenger.Server/QuantumMessenger.Server.csproj" />
+  <Project Path="QuantumMessenger.Tests/QuantumMessenger.Tests.csproj" />
+</Solution>
